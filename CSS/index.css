@@ -153,13 +153,13 @@ body {
 
 /* about */
 
-.about, 
+.about,
 .menures,
 .kontak {
   padding: 8rem 7% 1.4rem;
 }
 
-.about h2, 
+.about h2,
 .menures h2,
 .kontak h2 {
   text-align: center;
@@ -217,48 +217,48 @@ body {
   line-height: 1.6;
 }
 
-.menures .row{
+.menures .row {
   display: flex;
   flex-wrap: wrap;
   margin-top: 5rem;
   justify-content: center;
 }
 
-.menures .row .menucard{
+.menures .row .menucard {
   text-align: center;
   padding: 1rem;
 }
 
-.menures .row .imgmenu{
+.menures .row .imgmenu {
   border-radius: 38%;
   width: 170px;
   height: auto;
 }
 
-.menures .row .menucard .titlemenu{
+.menures .row .menucard .titlemenu {
   margin: 1rem auto 0.5rem;
 }
 /* kontak */
 
-.kontak .row{
+.kontak .row {
   display: flex;
   margin-top: 2rem;
   background-color: #222;
 }
 
-.kontak .row .maps{
+.kontak .row .maps {
   flex: 1 1 47rem;
   width: 100%;
   object-fit: cover;
 }
 
-.kontak .row form{
+.kontak .row form {
   flex: 1 1 45rem;
   padding: 5rem 2rem;
   text-align: center;
 }
 
-.kontak .row form .grup{
+.kontak .row form .grup {
   display: flex;
   align-items: center;
   margin-top: 1.6rem;
@@ -267,7 +267,7 @@ body {
   padding-left: 2rem;
 }
 
-.kontak .row form .grup input{
+.kontak .row form .grup input {
   width: 100%;
   padding: 2rem;
   font-size: 1.7rem;
@@ -275,7 +275,7 @@ body {
   color: #cc9544;
 }
 
-.kontak .row form .btn{
+.kontak .row form .btn {
   margin-top: 2rem;
   display: inline-block;
   padding: 1rem 3rem;
@@ -284,7 +284,7 @@ body {
   background-color: var(--primary);
   cursor: pointer;
   border-radius: 15px;
-  border: 2px solid grey ;
+  border: 2px solid grey;
 }
 
 /* footer */
@@ -296,11 +296,11 @@ footer {
   margin-top: 3rem;
 }
 
-footer .sosial{
+footer .sosial {
   padding: 1rem 0;
 }
 
-footer .sosial a{
+footer .sosial a {
   color: #fff;
   margin: 1rem;
 }
@@ -310,11 +310,11 @@ footer .links a:hover {
   color: var(--bg);
 }
 
-footer .links{
+footer .links {
   margin-bottom: 1.4rem;
 }
 
-footer .links a{
+footer .links a {
   color: #fff;
   padding: 0.7rem 1rem;
 }
@@ -323,7 +323,7 @@ footer .kredit {
   font-size: 0.8rem;
 }
 
-footer .kredit a{ 
+footer .kredit a {
   color: var(--bg);
   font-weight: 700;
 }
@@ -400,18 +400,18 @@ footer .kredit a{
     font-size: 1.5rem;
   }
 
-  .menures p{
+  .menures p {
     font-size: 1.2rem;
   }
-  .kontak .row{
+  .kontak .row {
     flex-wrap: wrap;
   }
-  
-  .kontak .row .maps{
+
+  .kontak .row .maps {
     height: 30rem;
   }
 
-  .kontak .row form{
+  .kontak .row form {
     padding-top: 0;
   }
 }
